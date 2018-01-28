@@ -1,14 +1,14 @@
 Welcome to the cryptoapp-cs428 wiki!
 
 Team Members: 
-Austin Gardner 
-Jake Smart 
-Felipe Centeno 
-Dan Mercer
-Santiago Verdu 
-Joshua Cockrell
-Rohit Khattar
-Danny Allen 
-Skyler Smith 
-Trevor Lyman 
-Patrick Mock 
+1. Austin Gardner 
+1. Jake Smart 
+1. Felipe Centeno 
+1. Dan Mercer
+1. Santiago Verdu 
+1. Joshua Cockrell
+1. Rohit Khattar
+1. Danny Allen 
+1. Skyler Smith 
+1. Trevor Lyman 
+1. Patrick Mock 
