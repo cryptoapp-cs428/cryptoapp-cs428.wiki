@@ -1,5 +1,7 @@
 # Team Role Descriptions
 
+> *http://bfwa.com/cs428/2018w/cs428180129-orgchart.pdf*
+
 ## Project Manager (Austin Gardner)
 TODO:
 
