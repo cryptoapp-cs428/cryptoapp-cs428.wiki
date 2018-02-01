@@ -4,15 +4,19 @@
 
 ## Project Manager (Austin Gardner)
 Track project progress in relation to relevant deadlines.
+
 Guide architects in understanding and meeting project goals and deadlines.
+
 Submit deliverables.
 
 ## Chief Software Architect (Josh Cockrell)
 Maintain conceptual integrity of the project architecture.
+
 Once development teams are formed, lead one of the teams.
 
 ## Junior Architect + Librarian (Dan Mercer)
 Record decisions made in meetings and keep track of the current project goals/descriptions.
+
 Once development teams are formed, lead one of the teams.
 
 ## Research Lead (Dan Mercer, Santiago Verdu)
