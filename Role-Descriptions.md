@@ -3,18 +3,22 @@
 > *http://bfwa.com/cs428/2018w/cs428180129-orgchart.pdf*
 
 ## Project Manager (Austin Gardner)
-TODO:
+Track project progress in relation to relevant deadlines.
+Guide architects in understanding and meeting project goals and deadlines.
+Submit deliverables.
 
 ## Chief Software Architect (Josh Cockrell)
-TODO:
+Maintain conceptual integrity of the project architecture.
+Once development teams are formed, lead one of the teams.
 
 ## Junior Architect + Librarian (Dan Mercer)
-TODO:
+Record decisions made in meetings and keep track of the current project goals/descriptions.
+Once development teams are formed, lead one of the teams.
 
 ## Research Lead (Dan Mercer, Santiago Verdu)
-TODO:
+Communicate between researchers and the Project Manager / Chief Architect.
 
 ## Researcher
-TODO:
+Learn about the technologies used to create ethereum apps by doing the Ethereum tutrorial.
 
 > Note: will be changed/expanded by the 12th, when we end the Research Phase.
