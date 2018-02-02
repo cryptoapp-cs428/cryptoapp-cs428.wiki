@@ -1,3 +1,6 @@
+1. [Organization Chart](Phase-1-Organization-Chart)
 
 
-> See http://sequoia.cs.byu.edu/cs428/site/content/coursework#project-jump for detailed instructions about deliverables.
+***
+
+> For detailed instructions about deliverables, see http://sequoia.cs.byu.edu/cs428/site/content/coursework#project-jump.
