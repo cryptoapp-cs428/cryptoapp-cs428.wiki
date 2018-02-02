@@ -9,13 +9,13 @@ Guide architects in understanding and meeting project goals and deadlines.
 
 Submit deliverables.
 
-## Chief Software Architect (Josh Cockrell)
+## Chief Architect (Josh Cockrell)
 Maintain conceptual integrity of the project architecture.
 
 Once development teams are formed, lead one of the teams.
 
 ## Junior Architect + Librarian (Dan Mercer)
-Record decisions made in meetings and keep track of the current project goals/descriptions.
+Manage the software project configuration, such as external libraries and project structure, in cooperation with the Chief Architect.
 
 Once development teams are formed, lead one of the teams.
 
