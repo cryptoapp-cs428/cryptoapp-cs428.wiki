@@ -1,7 +1,5 @@
 # Team Role Descriptions
 
-> *http://bfwa.com/cs428/2018w/cs428180129-orgchart.pdf*
-
 ## Project Manager (Austin Gardner)
 Track project progress in relation to relevant deadlines.
 
@@ -26,3 +24,6 @@ Communicate between researchers and the Project Manager / Chief Architect.
 Learn about the technologies used to create ethereum apps by doing the Ethereum tutrorial.
 
 > Note: will be changed/expanded by the 12th, when we end the Research Phase.
+
+***
+> *For reference: http://bfwa.com/cs428/2018w/cs428180129-orgchart.pdf*
