@@ -3,4 +3,4 @@
 
 ***
 
-> For detailed instructions about deliverables, see http://sequoia.cs.byu.edu/cs428/site/content/coursework#project-jump.
+> *For detailed instructions about deliverables, see http://sequoia.cs.byu.edu/cs428/site/content/coursework#project-jump.*
