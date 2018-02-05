@@ -3,7 +3,7 @@ Welcome to the cryptoapp-cs428 wiki!
 # [[Team Deliverables]]:
 
 ### **Phase 1**
-* [Organization Chart](https://github.com/austingardner/cryptoapp-cs428/wiki/Phase-1-Organization-Chart)
+* [Organization Chart](https://github.com/austingardner/cryptoapp-cs428/files/1683614/Org.Chart.pdf)
 * [Roles Descriptions](https://github.com/austingardner/cryptoapp-cs428/wiki/Role-Descriptions)
 
 # Team Members: 
