@@ -1,8 +1,12 @@
 Welcome to the cryptoapp-cs428 wiki!
 
-* [[Team Deliverables]]
+# [[Team Deliverables]]:
 
-Team Members: 
+### **Phase 1**
+* [Organization Chart](https://github.com/austingardner/cryptoapp-cs428/wiki/Phase-1-Organization-Chart)
+* [Roles Descriptions](https://github.com/austingardner/cryptoapp-cs428/wiki/Role-Descriptions)
+
+# Team Members: 
 1. Austin Gardner 
 1. Jake Smart 
 1. Felipe Centeno 
