@@ -1,4 +1,4 @@
-Welcome to the cryptoapp-cs428 wiki!
+Welcome to the cryptoapp-cs428 wiki! This app will be made with Solidarity, Ethereum's language that has elements of C++, Python, and Javascript. This app could be something like a financial payments system, our own mini cryptocurrency, or something collectible and immutable (a crypto collectible) like cryptokitties Crypto Kitties Site.
 
 # [[Team Deliverables]]:
 
