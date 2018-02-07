@@ -5,6 +5,7 @@ Welcome to the cryptoapp-cs428 wiki! This app will be made with Solidarity, Ethe
 ### **Phase 1**
 * [Organization Chart](https://github.com/austingardner/cryptoapp-cs428/files/1683614/Org.Chart.pdf)
 * [Roles Descriptions](https://github.com/austingardner/cryptoapp-cs428/wiki/Role-Descriptions)
+* [Requirements](https://docs.google.com/document/d/1rbOJ18m1hX4jmMNLgsXt1G7P65AjAWBqMI6xUeTg9Ns/edit#)
 
 # Team Members: 
 1. Austin Gardner 
