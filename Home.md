@@ -10,6 +10,7 @@ Welcome to the cryptoapp-cs428 wiki! This app will be made with Solidarity, Ethe
 * [Gantt Chart (PDF)](https://github.com/cryptoapp-cs428/cryptoapp-cs428/blob/master/deliverableImages/gantt-chart.pdf)
 * [Architecture & Design Document](https://docs.google.com/document/d/1X70-nXt8J9NaHqAfr4SC2kOCnUnmwMHMdphZrSKBp04/edit)
 * [Testing Specification](https://docs.google.com/document/d/13MbK_RXMNHIZOf77CAcqA42-kXpWcIESCZrQGK4hiZo/edit?usp=sharing)
+* [Final Presentation](https://youtu.be/u4P4biOowf0)
 
 # Team Members: 
 1. Austin Gardner 
